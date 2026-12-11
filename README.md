@@ -1,5 +1,5 @@
 
-#FireFox Extensions
+## FireFox Extensions
 
 Three different FireFox extensions, mostly for my own use. 
 
